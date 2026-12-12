@@ -1,1 +1,0 @@
-# BSIT_1-2_Classmate_evaluation
