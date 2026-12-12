@@ -1,0 +1,41 @@
+:root{
+  --bg:#f6e6e6; --card:#fdfaf8; --tile:#fce8e8; --tile-b:#f6c4c8;
+  --ink:#3a1418; --mute:#7a5f62; --red1:#cf2236; --red2:#7d0f1c; --field:#fff;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#241114;--card:#321a1e;--tile:#4a2429;--tile-b:#6b343b;--ink:#fbeaea;--mute:#c9a5a9;--field:#2a1417;color-scheme:dark}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Figtree","Segoe UI",system-ui,sans-serif}
+main{max-width:520px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:8px 0 4px}
+.sub{color:var(--mute);margin:0 0 16px;font-size:14px}
+select,textarea,button{font:inherit;color:var(--ink)}
+
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+select{flex:1;min-width:0;background:var(--card);border:1px solid var(--tile-b);border-radius:10px;padding:8px 10px}
+.prog{font-size:13px;color:var(--mute)}
+
+.card{background:var(--card);border-radius:28px;padding:22px 20px;margin-bottom:18px;box-shadow:0 6px 24px rgba(125,15,28,.08)}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.av{width:58px;height:58px;flex:none;display:grid;place-items:center;margin:6px}
+.av span{width:46px;height:46px;border-radius:14px;transform:rotate(45deg);display:grid;place-items:center;
+  background:linear-gradient(160deg,var(--red1),var(--red2));box-shadow:0 8px 14px rgba(125,15,28,.3)}
+.av b{transform:rotate(-45deg);color:#fff;font-size:15px}
+.name{flex:1;font-weight:700;font-size:18px;letter-spacing:.2px;text-transform:uppercase}
+.done{visibility:hidden;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:8px 18px;
+  background:linear-gradient(160deg,var(--red1),var(--red2))}
+.card.ok .done{visibility:visible}
+
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.grid button{aspect-ratio:1/.95;border-radius:16px;border:1.5px solid var(--tile-b);background:var(--tile);font-size:20px;font-weight:500;cursor:pointer}
+.grid button.on{background:linear-gradient(150deg,var(--red1),var(--red2));color:#fff;border-color:transparent}
+.scale{display:flex;justify-content:space-between;color:var(--mute);font-size:14px;margin:10px 0 14px}
+
+textarea{width:100%;min-height:110px;border:2px solid var(--red1);border-radius:18px;padding:14px 16px;
+  background:var(--field);resize:vertical;outline:0;box-shadow:0 0 0 6px var(--tile)}
+
+.submit{text-align:center}
+.btn{background:linear-gradient(160deg,var(--red1),var(--red2));color:#fff;border:0;border-radius:999px;padding:12px 28px;font-weight:700;cursor:pointer}
+#msg{font-size:14px;color:var(--mute);min-height:20px}

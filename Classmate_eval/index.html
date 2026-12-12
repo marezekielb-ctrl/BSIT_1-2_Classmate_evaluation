@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classmate Evaluation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Classmate Evaluation</h1>
+  <p class="sub">Rate each classmate from 1 to 10 and leave a short comment. Your answers are saved on this device as you go.</p>
+
+  <div class="bar">
+    <select id="me" aria-label="Who are you?">
+      <option value="">Who are you? (your card will be hidden)</option>
+    </select>
+    <span class="prog" id="prog"></span>
+  </div>
+
+  <div id="list"></div>
+
+  <div class="submit">
+    <button class="btn" id="submit">Submit my evaluation</button>
+    <p id="msg"></p>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
